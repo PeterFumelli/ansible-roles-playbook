@@ -1,0 +1,7 @@
+- name: Install and configure full stack
+  hosts: all
+  become: true
+  roles:
+    - clickhouse
+    - vector-role
+    - lighthouse-role
